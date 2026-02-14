@@ -1,0 +1,1 @@
+Этот репозиторий содержит проект по соревнованию Titanic - Machine Learning from Disaster
